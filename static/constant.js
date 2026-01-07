@@ -57,6 +57,17 @@ const DNS_PROVIDERS = {
       "zh-cn": "<a target='_blank' href='https://dash.cloudflare.com/profile/api-tokens'>创建令牌 -> 编辑区域 DNS (使用模板)</a>",
     }
   },
+  duckdns: {
+    name: {
+      "en": "DuckDNS",
+    },
+    idLabel: "",
+    secretLabel: "Token",
+    helpHtml: {
+      "en": "<a target='_blank' href='https://www.duckdns.org/spec.jsp'>Get Token</a>",
+      "zh-cn": "<a target='_blank' href='https://www.duckdns.org/spec.jsp'>获取令牌</a>",
+    }
+  },
   huaweicloud: {
     name: {
       "en": "Huawei",

@@ -18,6 +18,7 @@ var (
 	Addresses = []string{
 		alidnsEndpoint,
 		aliesaEndpoint,
+		duckdnsEndpoint,
 		baiduEndpoint,
 		zonesAPI,
 		recordListAPI,
@@ -79,6 +80,8 @@ func RunOnce() {
 			dnsSelected = &Callback{}
 		case "baiducloud":
 			dnsSelected = &BaiduCloud{}
+		case "duckdns":
+			dnsSelected = &Duckdns{}
 		case "porkbun":
 			dnsSelected = &Porkbun{}
 		case "godaddy":
